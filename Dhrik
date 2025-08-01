@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhrik Pvt. Ltd. | India’s No.1 Tech Accessories Brand</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background-color: #f8f9fa; color: #333; line-height: 1.6; }
+    header { background: #003366; color: white; padding: 20px; text-align: center; }
+    nav { display: flex; justify-content: center; background: #002244; padding: 10px 0; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    .hero { background: linear-gradient(to right, #0052cc, #00b8d9); color: white; padding: 60px 20px; text-align: center; }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    .hero p { font-size: 1.2rem; }
+    .cta-btn { background: #ff6600; color: white; padding: 10px 20px; margin-top: 20px; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; }
+    .section { padding: 40px 20px; text-align: center; }
+    .section h2 { color: #003366; margin-bottom: 20px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; padding: 0 20px; }
+    .product-card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    .product-card img { width: 100%; border-radius: 8px; height: 150px; object-fit: cover; }
+    .product-card h3 { margin: 10px 0 5px; font-size: 1.1rem; }
+    .product-card p { font-size: 0.9rem; color: #666; }
+    .footer { background: #001122; color: white; padding: 20px; text-align: center; font-size: 0.9rem; }
+    .credit { font-size: 0.8rem; color: #ccc; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Dhrik Pvt. Ltd.</h1>
+    <p>India’s No.1 Memory Card & Accessories Brand</p>
+  </header>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="#about">About</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <h1>Top Tech Accessories at Best Prices</h1>
+    <p>Trusted by thousands across India – Memory Cards, Hard Disks, Mobile & Computer Accessories</p>
+    <button class="cta-btn">Shop Now</button>
+  </section>
+
+  <section id="products" class="section">
+    <h2>Our Bestsellers</h2>
+    <div class="products">
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2021/02/15/19/38/memory-card-6017751_1280.jpg" alt="Micro SD Card">
+        <h3>Micro SD Card</h3>
+        <p>Ultra-fast read/write speed, waterproof</p>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2014/04/05/11/39/laptop-316278_1280.jpg" alt="Laptop">
+        <h3>Compact Laptop</h3>
+        <p>Lightweight, sleek, perfect for work on-the-go</p>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2015/01/21/14/14/smartphone-606950_1280.jpg" alt="Mobile Accessories">
+        <h3>Mobile Accessories</h3>
+        <p>Cables, chargers, power banks & more</p>
+      </div>
+      <div class="product-card">
+        <img src="https://cdn.pixabay.com/photo/2016/08/18/19/21/hard-drive-1601100_1280.jpg" alt="Hard Disk">
+        <h3>External Hard Disk</h3>
+        <p>1TB, shock-resistant, USB 3.0 high-speed</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About Dhrik</h2>
+    <p>At Dhrik Pvt. Ltd., we’re on a mission to make high-performance tech accessories affordable and reliable for every Indian. With 10,000+ customers served, our reputation is built on speed, trust, and unbeatable value.</p>
+    <p class="credit">Website crafted with care by a community of 3000+ developers</p>
+  </section>
+
+  <section id="testimonials" class="section">
+    <h2>What Buyers Say</h2>
+    <p>“Lightning-fast delivery and amazing quality memory cards!” – A. Verma</p>
+    <p>“Bought hard disks in bulk, top service and packaging. Highly recommended.” – K. Patel</p>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: dhrik.official@email.com</p>
+    <p>WhatsApp: +91-90000-00000</p>
+    <p>Instagram: @dhriktech</p>
+  </section>
+
+  <footer class="footer">
+    &copy; 2025 Dhrik Pvt. Ltd. | Made with 💻 for India
+    <div class="credit">Built by 3000+ developers worldwide for Dhrik Pvt. Ltd.</div>
+  </footer>
+</body>
+</html>
